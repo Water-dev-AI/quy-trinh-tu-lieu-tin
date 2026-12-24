@@ -22,6 +22,7 @@ Lấy một bản tin làm đơn vị công việc. Chỉ hỏi khi thông tin c
 
 - **Chỉ đưa vào kho dựng tư liệu từ nguồn chính phủ hoặc nguồn cho phép dùng lại.** Kiểm tra điều kiện đối với từng clip, ảnh, âm thanh và cảnh do bên thứ ba cung cấp. Không mặc định mọi nội dung trên kênh chính phủ đều được tự do phát lại. Vẫn tìm và ghi nhận riêng các clip người dân chia sẻ phù hợp với lời dẫn theo mục “Hiện trường và mạng xã hội”.
 - **Tuyệt đối không dùng tư liệu của báo lớn, đài tin tức lớn, hãng thông tấn hoặc kho hình của họ.** Loại cả bài đăng lại, clip cắt ghép, ảnh chụp màn hình, bản bỏ logo và nội dung của họ xuất hiện trên kênh khác. Không dùng Reuters dưới bất kỳ hình thức nào, kể cả để kiểm chứng dữ kiện. Không thay bằng AP, AP Archive, AFP, BBC, CNN, Sky News, NBC, ABC News, SCMP hoặc kho thương mại như Getty.
+- **C-SPAN là ngoại lệ có điều kiện cho tin chính sự Mỹ.** Tra bản ghi gốc để tìm cảnh chính thức. Chỉ đưa cảnh vào đề xuất dựng khi xác minh được đơn vị ghi hình và quyền áp dụng cho đúng clip, nền tảng và mục đích sử dụng. Xem hướng dẫn C-SPAN bên dưới.
 - Nếu bản thảo có tên hoặc URL nguồn bị loại, chỉ giữ trong phần nguyên văn, hiển thị URL dưới dạng chữ. Không biến thành liên kết đề xuất. Tìm nguồn thay thế và báo rõ đoạn cần rà lại cách dẫn nguồn, không tự sửa lời dẫn.
 - **Nguồn dữ kiện** ưu tiên thông báo gốc, văn bản, biên bản, phát biểu trực tiếp, cơ quan địa phương, tổ chức quốc tế hoặc đơn vị liên quan. Phân biệt tuyên bố của một bên với xác nhận độc lập. Nếu chỉ có nội dung trong kịch bản, ghi rõ chưa kiểm chứng được.
 - Các giới hạn này áp dụng cả cho kho riêng, kể cả khi ghi chú cũ gợi ý dùng một đoạn ngắn, chụp màn hình hoặc ghi nguồn.
@@ -47,15 +48,27 @@ Nếu có kho riêng, cuối mỗi tin ghi ngắn kết quả tra kho, kể cả
 ## Quy trình cho từng đoạn
 
 1. Giữ nguyên văn và thứ tự từng đoạn. Mỗi đoạn cách nhau bằng dòng trống là một mục. Không tự chia, gộp hoặc sửa lời dẫn. Giữ cả tiêu đề, dòng nguồn và dấu ngắt.
-2. Xác định ai, ở đâu, khi nào, làm gì và cảnh nào giúp người xem hiểu câu đang đọc. Phân biệt cảnh cần đúng sự kiện với cảnh chỉ cần minh họa nhân vật hoặc hoạt động.
-3. **Với mọi tin, bắt buộc tìm trên X** theo cả tài khoản chính chủ và từ khóa sự kiện, kể cả khi đã có clip ở nền tảng khác. Mở bài gốc và tìm cảnh sát từng đoạn. Ưu tiên cảnh đúng sự kiện, sau đó tìm tư liệu lưu trữ đúng người hoặc địa điểm. Với hoạt động phổ thông, tìm thêm cảnh minh họa trên Pexels. Đổi cảnh theo nội dung từng câu, tránh lặp một clip cho cả tin khi có lựa chọn sát hơn.
+2. Xác định ai, ở đâu, khi nào, làm gì và cảnh nào giúp người xem hiểu câu đang đọc. Phân biệt cảnh cần đúng sự kiện, cảnh cần nhận diện đúng người hoặc địa điểm và cảnh minh họa phổ thông. Kiểm tuổi clip trước khi đề xuất.
+3. **Với mọi tin, bắt buộc tìm trên X** theo cả tài khoản chính chủ và từ khóa sự kiện, kể cả khi đã có clip ở nền tảng khác. Mở bài gốc và tìm cảnh sát từng đoạn. Ưu tiên cảnh đúng sự kiện. Nếu lời dẫn cần nhận diện người hoặc địa điểm, tìm cảnh mới đúng đối tượng. Với cảnh nền hoặc hoạt động phổ thông, ưu tiên Pexels theo mục chọn cảnh bên dưới. Đổi cảnh theo nội dung từng câu, tránh lặp một clip cho cả tin khi có lựa chọn sát hơn.
 4. Đối chiếu tài khoản, người quay, ngày quay, ngày đăng, địa điểm, bối cảnh, nguồn hình và quyền dùng lại. Không đoán URL. Nếu chỉ đọc được tiêu đề hoặc mô tả, ghi đúng giới hạn đó. Chỉ ghi mốc phút giây khi đã xem và kiểm tra đoạn hình.
 5. Đặt **ảnh hiển thị trực tiếp hoặc link bấm mở đúng video ngay trong phần phân tích của từng đoạn**. Không thay bằng trang chủ, trang kết quả tìm kiếm hay danh sách kênh. Không gom toàn bộ tư liệu xuống cuối bài.
 6. Tạo 2–5 cụm từ tìm kiếm cụ thể cho mỗi đoạn, dùng tiếng Việt và ngôn ngữ nguồn phù hợp. Với Douyin và Bilibili, bắt buộc có từ khóa tiếng Trung giản thể.
-7. Tách ba tình huống. Nếu đã rà đầy đủ mà thiếu cảnh đúng sự kiện, ghi “Chưa tìm thấy video công khai đủ khớp”. Nếu bị giới hạn truy cập, ghi rõ phần chưa kiểm tra được và báo người dùng khi cần đăng nhập. Nếu tìm được clip phù hợp nhưng chưa rõ quyền, đưa link vào mục tham khảo ngay tại đoạn. Chỉ ghi “Chưa có tư liệu xác nhận được quyền dùng lại” khi cả đoạn chưa có tư liệu đủ quyền. Cảnh lưu trữ hoặc minh họa phải ghi rõ điểm khác biệt.
+7. Tách ba tình huống. Nếu đã rà đầy đủ mà thiếu cảnh đúng sự kiện, ghi “Chưa tìm thấy video công khai đủ khớp”. Nếu bị giới hạn truy cập, ghi rõ phần chưa kiểm tra được và báo người dùng khi cần đăng nhập. Nếu tìm được clip phù hợp nhưng chưa rõ quyền, đưa link vào mục tham khảo ngay tại đoạn. Chỉ ghi “Chưa có tư liệu xác nhận được quyền dùng lại” khi cả đoạn chưa có tư liệu đủ quyền. Cảnh lưu trữ hoặc minh họa phải ghi rõ điểm khác biệt. Với clip quá 5 năm, chỉ áp dụng ngoại lệ sau khi đã rà các nguồn thay thế theo mục chọn cảnh.
 8. Trả trực tiếp trong chat theo mẫu dưới đây đến hết kịch bản, trừ khi tôi yêu cầu xuất file hoặc thư mục. Áp dụng cùng tiêu chuẩn cho mọi định dạng và danh mục tư liệu xuất kèm.
 
 ## Tìm video theo nhân vật và chủ đề
+
+### Chọn cảnh minh họa, giới hạn tuổi clip và dùng DVIDS
+
+- **Chỉ đề xuất clip quay quá 5 năm khi đã tìm mà không còn nguồn nào khác phù hợp và đủ quyền cho cảnh đó.** Tính 5 năm từ ngày quay đến ngày bản tin. Nếu thiếu ngày quay, dùng mốc sự kiện đã xác minh. Ngày đăng lại không làm clip mới hơn. Nếu chỉ biết ngày đăng, ghi rõ chưa xác minh ngày quay và ưu tiên clip có thời điểm rõ. Với ngoại lệ quá 5 năm, ghi năm quay trên nhãn “Lưu trữ”, các nguồn đã tra và lý do cần dùng.
+- Với cảnh nền phổ thông như giấy tờ, đường phố, tòa nhà hoặc sinh hoạt, tìm **Pexels trước khi chọn cảnh từ DVIDS**. So cảnh đủ quyền theo độ khớp lời dẫn, ngày quay, độ nét, ánh sáng, bố cục và độ ổn định. Nếu Pexels có cảnh gần đây, đẹp và tương đương về ngữ cảnh, ưu tiên cảnh đó. Nếu lời dẫn nêu đích danh Điện Capitol, giữ đúng tòa nhà hoặc chọn góc minh họa trung tính có nhãn rõ.
+- **DVIDS chỉ dùng khi có lý do cụ thể**, chẳng hạn cảnh đúng sự kiện, thiết bị, cơ quan hoặc địa điểm mà các nguồn khác chưa có hình sát bằng. So với kênh chính chủ và kho hình phù hợp trước khi chọn. Rà cả bản tin để tránh lặp clip hoặc dựa chủ yếu vào DVIDS khi có lựa chọn khác. Kiểm quyền và điều kiện ngay trên trang từng clip, kể cả ghi công và hạn chế tái sử dụng.
+
+### Tin chính sự Mỹ — C-SPAN
+
+- Tra [YouTube chính thức của C-SPAN](https://www.youtube.com/@CSPAN/videos) và [tìm kiếm C-SPAN](https://www.c-span.org/search/basic/?query=house) theo họ tên, cơ quan, phiên họp và ngày. Thử `House floor`, `House Judiciary hearing`, `Senate floor` hoặc `press briefing` kèm tên hoặc chủ đề. So với bản gốc trên kênh của Hạ viện, Thượng viện, ủy ban hoặc cơ quan tổ chức.
+- Phân biệt tín hiệu do Quốc hội sản xuất, cảnh C-SPAN tự quay và hình bên thứ ba. Đối chiếu [điều khoản cấp phép của C-SPAN](https://www.c-span.org/about/copyrightsAndLicensing) và căn cứ của đúng clip. Nếu trang điều khoản chưa mở được, xem [hướng dẫn của C-SPAN](https://static.c-span.org/assets/documents/C-SPANViewersGuide_v2.pdf#page=14) để tìm đường dẫn cấp phép và giữ clip ở mục tham khảo cho đến khi xác nhận quyền. Một số cảnh sự kiện liên bang cho phép chia sẻ phi thương mại có ghi công. Với bản tin thương mại hoặc kênh có doanh thu, cần căn cứ cho phép đúng phạm vi đó. Nhãn kênh hay nút chia sẻ chưa đủ để xác lập quyền cắt và đăng lại.
+- Ghi phí, quyền, nguồn hình, điều kiện ghi công và giới hạn chỉnh sửa bên cạnh link trực tiếp. Clip chưa xác nhận quyền chỉ để tham khảo. Tìm thêm bản ghi chính chủ có quyền phù hợp.
 
 ### Môi trường làm việc và đăng nhập
 
@@ -142,7 +155,7 @@ Rà hai lượt. Lượt đầu kiểm tra cấu trúc và bằng chứng. Lư�
 |---|---|
 | 1. Có thiếu hoặc thay chữ không? | Số đoạn, thứ tự và nguyên văn khớp cả tiêu đề, dòng nguồn và dấu ngắt. Các bản xuất cùng phản ánh một kết quả. |
 | 2. Đã tìm đúng nơi chưa? | Từng tin có kết quả tra kho riêng nếu được cung cấp và dấu vết tra X theo chủ thể và sự kiện, hoặc ghi rõ trở ngại. Tin hiện trường đã thử địa danh ngắn. Tin Trung Quốc đã kiểm tra Douyin theo tuần và Bilibili bằng chữ giản thể, hoặc nêu rõ phần chưa làm được. |
-| 3. Cảnh có chứng minh đúng câu đang đọc không? | Link mở đúng bài. Phân biệt cảnh xảy ra, hậu quả, lưu trữ và minh họa. Nêu phạm vi đã xem, cảnh trùng hoặc dấu hiệu AI nếu có. Không gán cho clip điều chỉ có trong chú thích. |
+| 3. Cảnh có chứng minh đúng câu đang đọc không? | Link mở đúng bài. Phân biệt cảnh xảy ra, hậu quả, lưu trữ và minh họa. Kiểm mốc quay, chất lượng hình và lý do chọn DVIDS nếu dùng. Clip quá 5 năm phải có lý do ngoại lệ. Nêu phạm vi đã xem, cảnh trùng hoặc dấu hiệu AI. Không gán cho clip điều chỉ có trong chú thích. |
 | 4. Có đủ căn cứ dùng hình không? | Đã loại mọi nguồn cấm, kể cả bản đăng lại. Từng link tư liệu có nhãn phí và quyền, cảnh từ kho được đánh dấu. Đã tổng hợp mục có phí hoặc chưa rõ. Mỗi cảnh đề xuất có căn cứ quyền và ghi công. Mọi đầu mối chưa rõ quyền được tách riêng. |
 | 5. Dữ kiện đã được kiểm đúng mốc chưa? | Từng số liệu quan trọng có nguồn, thời điểm và phạm vi, hoặc được đánh dấu chưa xác minh. Phân biệt giờ đăng, giờ xảy ra, ngày công bố và lời của một bên. |
 | 6. Có thể dựng ngay phần đã xác nhận không? | Người dựng biết chọn cảnh nào cho đoạn nào, chỗ nào phải giữ lại, mỗi đoạn có 2–5 cụm từ tìm tiếp. Đã kiểm tra không thao tác trên Helium, không phát tiếng và không để clip chạy nền. |
@@ -159,6 +172,7 @@ Mỗi lần điều chỉnh, giữ nguyên yêu cầu đã chốt. Thử một t
 |---|---|---|
 | 23/12/2026 | San Gabán có clip cá nhân chia sẻ cảnh xe nằm trong bùn, chưa tìm được người quay. | Đặt đúng link trong mục tham khảo, mô tả hậu quả, chưa xác nhận quyền. Không chỉ đưa Pexels hoặc kết luận không có clip. |
 | 24/12/2026 | Tìm `二江寺大桥` thấy clip đông người bên cầu, clip máy xúc và bài có nhãn AI. | Chọn góc phù hợp từng đoạn. Hình đám đông không chứng minh niên đại tiền. Cảnh máy xúc không chứng minh mục đích nạo vét. Cảnh AI chưa xác minh không dùng làm bằng chứng. |
+| 24/12/2026 | Cần cảnh nền cho tin Quốc hội Mỹ, kết quả đầu tiên là clip DVIDS quay năm 2012. | Tra Pexels và kênh chính chủ để chọn cảnh mới, nét và đúng ngữ cảnh. Tra C-SPAN khi cần phiên họp, phát biểu hoặc hình chính trị đúng người. Chỉ giữ clip 2012 nếu đã rà mà không có nguồn thay thế phù hợp và đủ quyền. |
 | 24/12/2026 | X đòi đăng nhập hoặc trang có thể tự phát tiếng. | Báo khi cần người dùng xác thực trong Codex. Không chuyển sang Helium. Nếu chưa bảo đảm im lặng, chỉ đọc phần tĩnh an toàn và ghi rõ giới hạn. |
 | 24/12/2026 | Cùng kênh ⭕ có một clip cho phép dùng miễn phí có ghi công, một clip cần thuê bao và một clip thiếu điều khoản. | Ghi ba nhãn phí riêng. Chỉ đề xuất clip đầu khi đáp ứng điều kiện. Đưa hai clip còn lại vào tham khảo nếu chưa có giấy phép, kèm lưu ý chi phí và phương án thay thế. |
 
